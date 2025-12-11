@@ -1,0 +1,17 @@
+<Window ...>
+    <Window.DataContext>
+        <local:CounterViewModel />
+    </Window.DataContext>
+
+    <StackPanel>
+        <TextBlock FontSize="24"
+                   Text="{Binding CountDisplay}"
+                   HorizontalAlignment="Center"
+                   Margin="20" />
+
+        <Button Content="Haz Click"
+                Command="{Binding IncrementCommand}"
+                Width="150"
+                Height="50" />
+    </StackPanel>
+</Window>
